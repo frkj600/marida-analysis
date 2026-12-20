@@ -1,101 +1,154 @@
-# Marine debris detection on MARIDA (Sentinel-2)
+# Making Waves with Waste: Identifying Marine Plastics in Oceans
 
-Course project for CSCI 8523. We reproduce the Random Forest and U-Net baselines of the MARIDA benchmark and add boosted tree models (XGBoost, LightGBM) and a second network (UNet++). We then study class weights, decision thresholds, feature sets, single-band ablation and the sources of false positives.
+### CSCI 8523 – Final Project
+University of Minnesota Twin Cities | Fall 2026
 
-**Paper:** Kikaki et al., "MARIDA: A benchmark for Marine Debris detection from Sentinel-2 remote sensing data", *PLOS ONE* 17(1), 2022.
+## Team Members
 
-Full results and explanations are in [MARIDA_results.md](MARIDA_results.md).
+- Farhana Anjum
+- Saanvi Surve
+- Hui Qin Rochelle Kwang
 
-## Main results (test set, mean of 5 seeds)
+## Project Overview
 
-Of the 194,863 labelled test pixels, only 381 (0.2%) are marine debris.
+This project focuses on detecting floating marine debris using Sentinel-2 satellite imagery from the MARIDA dataset. Marine debris detection is challenging due to severe class imbalance, limited labelled data and spectral similarities between debris and other marine materials.
 
-| Model | Features | Debris IoU | False alarms | Mean IoU |
-|---|---|---|---|---|
-| *Paper RF* | 25 | *0.65* | – | *0.69* |
-| RF (paper settings) | 25 | 0.594 | 225 | 0.681 |
-| RF tuned (threshold) | 25 | 0.669 | 121 | 0.687 |
-| **XGBoost final** | 25 | 0.665 | **81** | **0.692** |
-| LightGBM final | 19 | **0.675** | 94 | 0.609 |
-| *Paper U-Net* | 11 | *0.33* | – | *0.57* |
-| U-Net baseline | 11 | 0.279 | 621 | 0.540 |
-| UNet++ baseline | 11 | 0.244 | 681 | 0.533 |
-| U-Net fine-tuned | 19 | 0.503 | 193 | 0.630 |
-| UNet++ fine-tuned | 19 | 0.496 | 261 | 0.637 |
+We reproduced the Random Forest and U-Net baselines from the original MARIDA paper and extended the experiments by implementing additional machine learning and deep learning models. We investigated how feature engineering, class weighting and decision threshold tuning affect model performance.
 
-**Key findings**
-- The paper's strong class weights (debris 79× Sediment-Laden Water) make boosting over-predict debris. Softer weights (α = 0.5 or 0) and a validation-tuned debris threshold fix this.
-- With the same tuned threshold, RF ties with the boosting models on debris IoU. XGBoost on 25 features is best overall, with the fewest false alarms and the best mean IoU.
-- Spectral indices help every model. The near-infrared band B8 is essential.
-- The networks reproduce the paper but stay below the tree models on debris. Adding spectral indices as input nearly doubles their debris IoU.
-- Most remaining false alarms come from marine water and ships.
+## Dataset
 
-## Feature sets
+We used the Marine Debris Archive (MARIDA) dataset, which consists of 1,381 Sentinel-2 image patches of size 256 × 256 pixels.
 
-| Name | Features |
-|---|---|
-| SS | 11 Sentinel-2 bands |
-| SS_SI | + 8 spectral indices (NDVI, FAI, FDI, SI, NDWI, NRD, NDMI, BSI) = 19 |
-| SS_SI_GLCM | + 6 GLCM texture features (13 × 13 window) = 25 |
+The official dataset splits were maintained throughout the experiments.
 
-## Data
+| Split | Patches | Labelled Pixels | Debris Pixels |
+|-------|---------|-----------------|---------------|
+| Training | 694 | 429,412 | 1,943 |
+| Validation | 328 | 213,102 | 1,075 |
+| Testing | 359 | 194,863 | 381 |
+| Total | 1,381 | 837,377 | 3,399 |
 
-- MARIDA: 1,381 patches of 256 × 256 pixels with train, validation and test splits. Only labelled pixels are used. Classes 12–15 are merged into Marine Water, which gives 11 classes.
-- On MSI the data is in `/projects/standard/csci8523/shared/marida` (`patches/`, `splits/`).
+Dataset: https://marine-debris.github.io/
 
-## Setup (UMN MSI)
+## Models Implemented
 
-```bash
-module load conda
-conda activate marida
-# The networks also need a GPU build of torch:
-pip install torch --index-url https://download.pytorch.org/whl/cu126
-```
+- Random Forest (RF)
+- XGBoost
+- LightGBM
+- U-Net
+- U-Net++
 
-Before running anything, set `DATA_DIR` and `PROJECT_DIR` in each notebook's settings cell to your own folders.
+## Feature Engineering
 
-## How to run
+We experimented with three different feature sets.
 
-Each notebook has an sbatch script. Submit it from the project folder with the course account:
+| Feature Set | Description | Total Features |
+|-------------|-------------|----------------|
+| SS | Sentinel-2 spectral bands | 11 |
+| SS + SI | Spectral bands and spectral indices | 19 |
+| SS + SI + GLCM | Spectral bands, spectral indices and texture features | 25 |
 
-```bash
-sbatch --account=csci8523 run_xgb_final.sbatch
-```
+The spectral indices include NDVI, NDWI, NDMI, FAI, FDI, SI, NRD and BSI.
 
-Every job saves its progress. If it hits the time limit, submit it again, and finished runs are skipped. The executed notebook is saved as `<name>_run.ipynb`.
+The GLCM texture features include contrast, dissimilarity, homogeneity, energy, correlation and angular second moment.
 
-**Order**
+## Experiments Performed
 
-1. `rf_all_3_models.ipynb` and `rf_all_3_models_remaining_4_seeds.ipynb`: RF reproduction, 5 seeds. This also builds the feature cache in `~/marida_rf_reproduction`, which the tree notebooks reuse.
-2. `xgb_final.ipynb` (`run_xgb_final.sbatch`) and `lgbm_final.ipynb` (`run_lgbm_final.sbatch`): baselines, tuned final models, RF tuned and feature importance.
-3. `final_comparison.ipynb` (`run_final_comparison.sbatch`): master table and plots. It trains nothing.
-4. `band_ablation.ipynb` (`run_band_ablation.sbatch`): removes one band at a time.
-5. `unet_final.ipynb` and `unetpp_final.ipynb` (`run_unet_final.sbatch`, `run_unetpp_final.sbatch`): network baselines. They need a GPU.
-6. `unet_fine_tuned.ipynb` (`run_unet_fine_tuned.sbatch`): network experiments (11 or 19 channels × class-weight strength × decision rule). It needs a GPU and the baselines from step 5.
-7. `unet_comparison.ipynb` (`run_unet_comparison.sbatch`): compares all networks with the paper and the tree models. It runs without a GPU.
+- Reproduction of the original MARIDA baselines
+- Comparison of tree-based and deep learning models
+- Hyperparameter tuning
+- Class weighting and soft weighting
+- Decision threshold tuning
+- Feature set ablation study
+- Individual spectral band ablation study
+- Feature importance analysis
+- Confusion matrix analysis
+- False-positive analysis
+- Evaluation across annotation confidence levels
 
-## Files
+## Evaluation Metrics
 
-| File | Results folder | Purpose |
-|---|---|---|
-| `rf_all_3_models*.ipynb` | `~/marida_rf_reproduction/paper` | RF reproduction and feature cache |
-| `xgb_final.ipynb` | `results/final_xgb/` | XGBoost baseline and final, RF tuned, feature importance |
-| `lgbm_final.ipynb` | `results/final_lgbm/` | LightGBM baseline and final, feature importance |
-| `final_comparison.ipynb` | `results/final_comparison/` | Master table and plots |
-| `band_ablation.ipynb` | `results/band_ablation/` | Single-band ablation |
-| `unet_final.ipynb` | `results/unet/` | U-Net baseline |
-| `unetpp_final.ipynb` | `results/unetpp/` | UNet++ baseline |
-| `unet_fine_tuned.ipynb` | `results/unet_fine_tuned/` | Fine-tuned U-Net and UNet++ |
-| `unet_comparison.ipynb` | `results/unet_comparison/` | Network comparison |
-| `plot_xgboost_overall.py` | `results/final_comparison/` | Overall XGBoost plots |
-| `tools/build_net_experiments.py` | – | Generates `unet_fine_tuned.ipynb` and `unet_comparison.ipynb` |
-| `tools/test_nb.py` | – | Runs a notebook locally on a small fake MARIDA dataset |
-| `MARIDA_results.md` | – | Full results, methods and limitations |
+- Intersection over Union (IoU)
+- Mean Intersection over Union (mIoU)
+- Precision
+- Recall / Class Pixel Accuracy
+- F1 Score
+- False Positives
 
-Older notebooks (`UNet.ipynb`, `xgb_improve.ipynb`, `lgbm_improve.ipynb`, `xgb_all_3_models_old.ipynb`) are earlier versions, kept for reference only.
+All final model configurations were evaluated using five random seeds (0, 1, 2, 3 and 5).
 
-## Evaluation
+## Final Results
 
-- **Main metric:** debris IoU = TP / (TP + FP + FN). We also report precision, recall, false alarms, F1 and mean IoU over the 11 classes.
-- **Seeds:** every model is trained with seeds 0, 1, 2, 3 and 5, and results are reported as mean ± standard deviation.
-- **Model selection:** all settings (class-weight strength, tree size, decision rule and threshold) are chosen on validation with the score (debris IoU + mean IoU) / 2. The test set is used once, at the end.
+The following table summarizes the performance of the selected model configurations on the test set, averaged across five random seeds.
+
+| Model | Features | Debris IoU | Precision | Recall | False Positives | mIoU |
+|-------|----------|------------|-----------|--------|-----------------|------|
+| Random Forest | 25 | 0.669 | 0.735 | **0.882** | 121 | 0.687 |
+| XGBoost | 25 | 0.665 | **0.792** | 0.806 | **81** | **0.692** |
+| LightGBM | 19 | **0.675** | 0.773 | 0.841 | 94 | 0.609 |
+| U-Net | 19 | 0.503 | 0.606 | 0.755 | 193 | 0.630 |
+| U-Net++ | 19 | 0.496 | 0.558 | 0.821 | 261 | 0.637 |
+
+## Key Findings
+
+- LightGBM achieved the highest debris IoU of 0.675 among the selected models.
+- XGBoost achieved the highest precision and the fewest false positives.
+- Random Forest achieved the highest recall among the selected configurations.
+- Spectral indices improved debris detection across all five model families.
+- Adding texture features did not consistently improve debris detection.
+- Decision threshold tuning significantly improved the performance of several models.
+- The near-infrared band B8 was particularly important for marine debris detection.
+- Marine water, ships and natural organic material were common sources of false positives.
+
+## Notebooks
+
+| Notebook | Description |
+|----------|-------------|
+| rf_all_3_models.ipynb | Random Forest baseline reproduction |
+| rf_all_3_models_remaining_4_seeds.ipynb | Random Forest experiments across additional seeds |
+| xgb_all_3_models.ipynb | Initial XGBoost experiments |
+| xgb_final_run.ipynb | XGBoost tuning, final evaluation and Random Forest threshold tuning |
+| lgbm_final_run.ipynb | LightGBM tuning and final evaluation |
+| unet_final_run.ipynb | U-Net baseline experiments |
+| unetpp_final_run.ipynb | U-Net++ baseline experiments |
+| unet_fine_tuned_run.ipynb | U-Net and U-Net++ fine-tuning |
+| band_ablation_run.ipynb | Individual spectral band removal experiments |
+| final_comparison.ipynb | Comparison of tree-based models |
+| unet_comparison.ipynb | Neural network model comparison |
+
+## Requirements
+
+The experiments were conducted using Python and Jupyter Notebooks on the Minnesota Supercomputing Institute (MSI) computing cluster.
+
+The main libraries used include:
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Scikit-image
+- Rasterio
+- XGBoost
+- LightGBM
+- PyTorch
+
+## How to Run
+
+1. Download the MARIDA dataset from the official dataset website.
+2. Clone or download this repository.
+3. Install the required Python libraries.
+4. Update the dataset, cache and output directory paths in the notebooks according to your local environment.
+5. Run the baseline and feature extraction notebooks.
+6. Run the model training and tuning notebooks.
+7. Run the comparison, ablation and evaluation notebooks after generating the required model outputs.
+
+The notebooks were originally developed on MSI. Directory paths may need to be modified before running them on another system. GPU access is recommended for training the deep learning models.
+
+## References
+
+1. Kikaki K, Kakogeorgiou I, Mikeli P, Raitsos DE, Karantzalos K (2022). MARIDA: A benchmark for Marine Debris detection from Sentinel-2 remote sensing data. PLOS ONE 17(1): e0262247.
+   https://doi.org/10.1371/journal.pone.0262247
+
+2. MARIDA Dataset and Project Website.
+   https://marine-debris.github.io/
+
