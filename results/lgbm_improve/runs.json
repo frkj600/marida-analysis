@@ -1,0 +1,102 @@
+{
+  "LGBM_GLCM_baseline_seed0_test": {
+    "config": {
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "threshold": null
+    },
+    "trees_used": 32,
+    "minutes": 0.79
+  },
+  "LGBM_GLCM_baseline_seed1_test": {
+    "config": {
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "threshold": null
+    },
+    "trees_used": 43,
+    "minutes": 0.75
+  },
+  "LGBM_GLCM_baseline_seed2_test": {
+    "config": {
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "threshold": null
+    },
+    "trees_used": 42,
+    "minutes": 0.72
+  },
+  "LGBM_GLCM_baseline_seed3_test": {
+    "config": {
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "threshold": null
+    },
+    "trees_used": 38,
+    "minutes": 0.84
+  },
+  "LGBM_GLCM_baseline_seed5_test": {
+    "config": {
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "threshold": null
+    },
+    "trees_used": 38,
+    "minutes": 0.71
+  },
+  "LGBM_GLCM_improved_seed0_test": {
+    "config": {
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "threshold": 0.6
+    },
+    "trees_used": 42,
+    "minutes": 0.97
+  },
+  "LGBM_GLCM_improved_seed1_test": {
+    "config": {
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "threshold": 0.6
+    },
+    "trees_used": 44,
+    "minutes": 1.02
+  },
+  "LGBM_GLCM_improved_seed2_test": {
+    "config": {
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "threshold": 0.6
+    },
+    "trees_used": 40,
+    "minutes": 0.98
+  },
+  "LGBM_GLCM_improved_seed3_test": {
+    "config": {
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "threshold": 0.6
+    },
+    "trees_used": 37,
+    "minutes": 0.92
+  },
+  "LGBM_GLCM_improved_seed5_test": {
+    "config": {
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "threshold": 0.6
+    },
+    "trees_used": 48,
+    "minutes": 1.05
+  }
+}

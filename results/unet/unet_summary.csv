@@ -1,0 +1,8 @@
+Metric,U-Net (ours)
+Debris IoU,0.279 ± 0.074
+Debris recall (PA),0.702 ± 0.097
+Debris precision,0.323 ± 0.109
+Debris false alarms,621 ± 225
+Debris F1,0.433 ± 0.090
+Mean IoU,0.540 ± 0.033
+Mean F1,0.649 ± 0.033

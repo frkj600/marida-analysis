@@ -1,0 +1,77 @@
+{
+  "XGB_SS_seed0_test": {
+    "best_iteration": 112,
+    "trees_used": 113,
+    "minutes": 0.66
+  },
+  "XGB_SS_seed1_test": {
+    "best_iteration": 111,
+    "trees_used": 112,
+    "minutes": 0.65
+  },
+  "XGB_SS_seed2_test": {
+    "best_iteration": 106,
+    "trees_used": 107,
+    "minutes": 0.63
+  },
+  "XGB_SS_seed3_test": {
+    "best_iteration": 129,
+    "trees_used": 130,
+    "minutes": 0.71
+  },
+  "XGB_SS_seed5_test": {
+    "best_iteration": 121,
+    "trees_used": 122,
+    "minutes": 0.68
+  },
+  "XGB_SS_SI_seed0_test": {
+    "best_iteration": 89,
+    "trees_used": 90,
+    "minutes": 0.68
+  },
+  "XGB_SS_SI_seed1_test": {
+    "best_iteration": 100,
+    "trees_used": 101,
+    "minutes": 0.73
+  },
+  "XGB_SS_SI_seed2_test": {
+    "best_iteration": 95,
+    "trees_used": 96,
+    "minutes": 0.7
+  },
+  "XGB_SS_SI_seed3_test": {
+    "best_iteration": 91,
+    "trees_used": 92,
+    "minutes": 0.69
+  },
+  "XGB_SS_SI_seed5_test": {
+    "best_iteration": 100,
+    "trees_used": 101,
+    "minutes": 0.73
+  },
+  "XGB_SS_SI_GLCM_seed0_test": {
+    "best_iteration": 82,
+    "trees_used": 83,
+    "minutes": 0.6
+  },
+  "XGB_SS_SI_GLCM_seed1_test": {
+    "best_iteration": 94,
+    "trees_used": 95,
+    "minutes": 0.66
+  },
+  "XGB_SS_SI_GLCM_seed2_test": {
+    "best_iteration": 70,
+    "trees_used": 71,
+    "minutes": 0.54
+  },
+  "XGB_SS_SI_GLCM_seed3_test": {
+    "best_iteration": 83,
+    "trees_used": 84,
+    "minutes": 0.6
+  },
+  "XGB_SS_SI_GLCM_seed5_test": {
+    "best_iteration": 75,
+    "trees_used": 76,
+    "minutes": 0.56
+  }
+}

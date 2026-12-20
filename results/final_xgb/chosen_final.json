@@ -1,0 +1,32 @@
+{
+  "SS": {
+    "features": "SS",
+    "alpha": 0.5,
+    "max_delta_step": 1,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "min_child_weight": 5,
+    "rule": "threshold",
+    "threshold": 0.45
+  },
+  "SS_SI": {
+    "features": "SS_SI",
+    "alpha": 0.0,
+    "max_delta_step": 1,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "min_child_weight": 5,
+    "rule": "argmax",
+    "threshold": null
+  },
+  "SS_SI_GLCM": {
+    "features": "SS_SI_GLCM",
+    "alpha": 0.5,
+    "max_delta_step": 0,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "min_child_weight": 5,
+    "rule": "undo_threshold",
+    "threshold": 0.45
+  }
+}

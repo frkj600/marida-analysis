@@ -1,0 +1,208 @@
+{
+  "sanity_run": false,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    5
+  ],
+  "tuning_seed": 0,
+  "selection_rule": "highest validation mean IoU, ties broken by validation Marine Debris IoU",
+  "grid": [
+    {
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "min_child_weight": 1
+    },
+    {
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "min_child_weight": 5
+    },
+    {
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 1
+    },
+    {
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5
+    },
+    {
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "min_child_weight": 1
+    },
+    {
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "min_child_weight": 5
+    },
+    {
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "min_child_weight": 1
+    },
+    {
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "min_child_weight": 5
+    },
+    {
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1
+    },
+    {
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 5
+    },
+    {
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 1
+    },
+    {
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5
+    }
+  ],
+  "fixed_params": {
+    "n_estimators": 2000,
+    "early_stopping_rounds": 50,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "multi:softprob",
+    "eval_metric": "mlogloss",
+    "tree_method": "hist"
+  },
+  "chosen_params": {
+    "XGB_SS": {
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1
+    },
+    "XGB_SS_SI": {
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1
+    },
+    "XGB_SS_SI_GLCM": {
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5
+    }
+  },
+  "class_weights_1_to_11": [
+    20.091330182941093,
+    44.87063740856844,
+    35.781351554037165,
+    53.99371306425248,
+    11.869095331545925,
+    0.5978628462432736,
+    0.38756470136961574,
+    0.25293973852628726,
+    83.23551075789882,
+    0.4496366568239409,
+    2.8181818181818183
+  ],
+  "confidence_weights_1_to_3": [
+    1.0,
+    0.6666666666666666,
+    0.3333333333333333
+  ],
+  "feature_scaling": "none (trees are unaffected by scaling)",
+  "train_split": "train",
+  "early_stopping_split": "val",
+  "evaluation_split": "test",
+  "n_jobs": 4,
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0"
+  },
+  "runs": {
+    "XGB_SS_seed0_test": {
+      "best_iteration": 112,
+      "trees_used": 113,
+      "minutes": 0.66
+    },
+    "XGB_SS_seed1_test": {
+      "best_iteration": 111,
+      "trees_used": 112,
+      "minutes": 0.65
+    },
+    "XGB_SS_seed2_test": {
+      "best_iteration": 106,
+      "trees_used": 107,
+      "minutes": 0.63
+    },
+    "XGB_SS_seed3_test": {
+      "best_iteration": 129,
+      "trees_used": 130,
+      "minutes": 0.71
+    },
+    "XGB_SS_seed5_test": {
+      "best_iteration": 121,
+      "trees_used": 122,
+      "minutes": 0.68
+    },
+    "XGB_SS_SI_seed0_test": {
+      "best_iteration": 89,
+      "trees_used": 90,
+      "minutes": 0.68
+    },
+    "XGB_SS_SI_seed1_test": {
+      "best_iteration": 100,
+      "trees_used": 101,
+      "minutes": 0.73
+    },
+    "XGB_SS_SI_seed2_test": {
+      "best_iteration": 95,
+      "trees_used": 96,
+      "minutes": 0.7
+    },
+    "XGB_SS_SI_seed3_test": {
+      "best_iteration": 91,
+      "trees_used": 92,
+      "minutes": 0.69
+    },
+    "XGB_SS_SI_seed5_test": {
+      "best_iteration": 100,
+      "trees_used": 101,
+      "minutes": 0.73
+    },
+    "XGB_SS_SI_GLCM_seed0_test": {
+      "best_iteration": 82,
+      "trees_used": 83,
+      "minutes": 0.6
+    },
+    "XGB_SS_SI_GLCM_seed1_test": {
+      "best_iteration": 94,
+      "trees_used": 95,
+      "minutes": 0.66
+    },
+    "XGB_SS_SI_GLCM_seed2_test": {
+      "best_iteration": 70,
+      "trees_used": 71,
+      "minutes": 0.54
+    },
+    "XGB_SS_SI_GLCM_seed3_test": {
+      "best_iteration": 83,
+      "trees_used": 84,
+      "minutes": 0.6
+    },
+    "XGB_SS_SI_GLCM_seed5_test": {
+      "best_iteration": 75,
+      "trees_used": 76,
+      "minutes": 0.56
+    }
+  }
+}

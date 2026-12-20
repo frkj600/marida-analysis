@@ -1,0 +1,12 @@
+True class / Predicted class,Marine Debris,Dense Sargassum,Sparse Sargassum,Natural Organic Material,Ship,Clouds,Marine Water,Sediment-Laden Water,Foam,Turbid Water,Shallow Water
+Marine Debris,311,0,2,5,5,2,55,0,1,0,0
+Dense Sargassum,0,692,65,3,0,0,0,0,0,0,0
+Sparse Sargassum,2,36,766,46,0,2,29,0,0,0,0
+Natural Organic Material,13,0,1,27,0,0,7,0,1,0,0
+Ship,35,0,1,5,844,116,106,6,49,10,2
+Clouds,20,0,169,0,168,28087,4360,1,0,28,10
+Marine Water,37,0,8,0,96,4340,24404,1,54,1463,216
+Sediment-Laden Water,22,0,0,0,6,0,17,92989,3,0,0
+Foam,2,0,0,0,159,15,21,28,160,2,0
+Turbid Water,0,0,0,0,0,32,1281,794,0,27889,2230
+Shallow Water,0,0,41,3,1,8,984,0,0,520,949

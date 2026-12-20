@@ -1,0 +1,40 @@
+{
+  "unet": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "prefix": "UNET_SI_W1.0",
+    "folder": "/projects/standard/csci8523/shared/anjum029/results/unet_fine_tuned",
+    "baseline": false,
+    "tag": "U-Net | 19 ch | alpha 1.0",
+    "rule": "threshold",
+    "threshold": 0.5,
+    "val": {
+      "debris_iou": 0.5440956651718983,
+      "mean_iou": 0.6715710254557224,
+      "debris_precision": 0.7346115035317861,
+      "debris_recall": 0.6772093023255814,
+      "false_alarms": 263,
+      "score": 0.6078333453138104
+    }
+  },
+  "unetpp": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "prefix": "UNETPP_SI_W1.0",
+    "folder": "/projects/standard/csci8523/shared/anjum029/results/unet_fine_tuned",
+    "baseline": false,
+    "tag": "UNet++ | 19 ch | alpha 1.0",
+    "rule": "threshold",
+    "threshold": 0.4,
+    "val": {
+      "debris_iou": 0.6009453072248481,
+      "mean_iou": 0.6364607660337775,
+      "debris_precision": 0.6867283950617284,
+      "debris_recall": 0.827906976744186,
+      "false_alarms": 406,
+      "score": 0.6187030366293128
+    }
+  }
+}

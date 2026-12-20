@@ -1,0 +1,4 @@
+features,argmax,threshold,undo,undo_threshold
+SS,0.668 (IoU 0.753),0.674 (IoU 0.763),0.659 (IoU 0.734),0.670 (IoU 0.753)
+SS_SI,0.693 (IoU 0.769),0.694 (IoU 0.768),0.693 (IoU 0.769),0.694 (IoU 0.768)
+SS_SI_GLCM,0.614 (IoU 0.541),0.646 (IoU 0.608),0.703 (IoU 0.729),0.702 (IoU 0.727)

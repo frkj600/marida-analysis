@@ -1,0 +1,422 @@
+{
+  "LGBM_SS_baseline_seed0_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 54,
+    "minutes": 0.11
+  },
+  "LGBM_SS_baseline_seed1_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 52,
+    "minutes": 0.1
+  },
+  "LGBM_SS_baseline_seed2_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 47,
+    "minutes": 0.1
+  },
+  "LGBM_SS_baseline_seed3_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 49,
+    "minutes": 0.1
+  },
+  "LGBM_SS_baseline_seed5_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 56,
+    "minutes": 0.11
+  },
+  "LGBM_SS_final_seed0_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 70,
+    "minutes": 0.22
+  },
+  "LGBM_SS_final_seed1_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 66,
+    "minutes": 0.21
+  },
+  "LGBM_SS_final_seed2_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 65,
+    "minutes": 0.21
+  },
+  "LGBM_SS_final_seed3_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 68,
+    "minutes": 0.21
+  },
+  "LGBM_SS_final_seed5_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 80,
+    "minutes": 0.23
+  },
+  "LGBM_SS_SI_baseline_seed0_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 32,
+    "minutes": 0.1
+  },
+  "LGBM_SS_SI_baseline_seed1_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 30,
+    "minutes": 0.1
+  },
+  "LGBM_SS_SI_baseline_seed2_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 35,
+    "minutes": 0.33
+  },
+  "LGBM_SS_SI_baseline_seed3_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 34,
+    "minutes": 0.08
+  },
+  "LGBM_SS_SI_baseline_seed5_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 32,
+    "minutes": 0.1
+  },
+  "LGBM_SS_SI_final_seed0_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 52,
+    "minutes": 0.23
+  },
+  "LGBM_SS_SI_final_seed1_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 55,
+    "minutes": 0.24
+  },
+  "LGBM_SS_SI_final_seed2_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 57,
+    "minutes": 0.24
+  },
+  "LGBM_SS_SI_final_seed3_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 52,
+    "minutes": 0.17
+  },
+  "LGBM_SS_SI_final_seed5_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "num_leaves": 63,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 52,
+    "minutes": 0.15
+  },
+  "LGBM_SS_SI_GLCM_baseline_seed0_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 32,
+    "minutes": 0.12
+  },
+  "LGBM_SS_SI_GLCM_baseline_seed1_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 43,
+    "minutes": 0.13
+  },
+  "LGBM_SS_SI_GLCM_baseline_seed2_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 42,
+    "minutes": 0.14
+  },
+  "LGBM_SS_SI_GLCM_baseline_seed3_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 38,
+    "minutes": 0.12
+  },
+  "LGBM_SS_SI_GLCM_baseline_seed5_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 38,
+    "minutes": 0.12
+  },
+  "LGBM_SS_SI_GLCM_final_seed0_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 1,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo",
+      "threshold": null
+    },
+    "trees_used": 47,
+    "minutes": 0.13
+  },
+  "LGBM_SS_SI_GLCM_final_seed1_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 1,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo",
+      "threshold": null
+    },
+    "trees_used": 43,
+    "minutes": 0.13
+  },
+  "LGBM_SS_SI_GLCM_final_seed2_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 1,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo",
+      "threshold": null
+    },
+    "trees_used": 44,
+    "minutes": 0.12
+  },
+  "LGBM_SS_SI_GLCM_final_seed3_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 1,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo",
+      "threshold": null
+    },
+    "trees_used": 44,
+    "minutes": 0.13
+  },
+  "LGBM_SS_SI_GLCM_final_seed5_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 1,
+      "num_leaves": 15,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo",
+      "threshold": null
+    },
+    "trees_used": 41,
+    "minutes": 0.11
+  }
+}

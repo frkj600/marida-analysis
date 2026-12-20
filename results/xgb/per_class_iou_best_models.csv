@@ -1,0 +1,12 @@
+Class,RF_SS_SI,XGB_SS_SI_GLCM
+Marine Debris,0.609 ± 0.007,0.431 ± 0.009
+Dense Sargassum,0.884 ± 0.003,0.875 ± 0.004
+Sparse Sargassum,0.572 ± 0.023,0.574 ± 0.016
+Natural Organic Material,0.260 ± 0.018,0.081 ± 0.010
+Ship,0.461 ± 0.004,0.476 ± 0.023
+Clouds,0.735 ± 0.004,0.859 ± 0.006
+Marine Water,0.653 ± 0.004,0.754 ± 0.003
+Sediment-Laden Water,0.994 ± 0.001,0.997 ± 0.001
+Foam,0.298 ± 0.017,0.528 ± 0.011
+Turbid Water,0.677 ± 0.069,0.891 ± 0.007
+Shallow Water,0.096 ± 0.022,0.339 ± 0.018

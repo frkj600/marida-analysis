@@ -1,0 +1,17 @@
+{
+  "XGB_SS": {
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "min_child_weight": 1
+  },
+  "XGB_SS_SI": {
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "min_child_weight": 1
+  },
+  "XGB_SS_SI_GLCM": {
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "min_child_weight": 5
+  }
+}

@@ -1,0 +1,4 @@
+Confidence,Debris pixels,Recall
+High,115,0.763 ± 0.115
+Moderate,173,0.706 ± 0.069
+Low,93,0.619 ± 0.146

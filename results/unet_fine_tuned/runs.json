@@ -1,0 +1,182 @@
+{
+  "UNET_W0.5_seed0": {
+    "arch": "unet",
+    "input": "SS",
+    "alpha": 0.5,
+    "best_epoch": 44,
+    "best_val_loss": 0.5927008188196591,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 3.5
+  },
+  "UNET_W0.0_seed0": {
+    "arch": "unet",
+    "input": "SS",
+    "alpha": 0.0,
+    "best_epoch": 44,
+    "best_val_loss": 0.5463457538613251,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 3.5
+  },
+  "UNET_SI_W1.0_seed0": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 42,
+    "best_val_loss": 0.4397444324124427,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 4.3
+  },
+  "UNET_SI_W0.5_seed0": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 0.5,
+    "best_epoch": 44,
+    "best_val_loss": 0.4028625087369056,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 4.4
+  },
+  "UNET_SI_W0.0_seed0": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 0.0,
+    "best_epoch": 39,
+    "best_val_loss": 0.42270293051288244,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 3.9
+  },
+  "UNETPP_W0.5_seed0": {
+    "arch": "unetpp",
+    "input": "SS",
+    "alpha": 0.5,
+    "best_epoch": 42,
+    "best_val_loss": 0.509698632927168,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.5
+  },
+  "UNETPP_W0.0_seed0": {
+    "arch": "unetpp",
+    "input": "SS",
+    "alpha": 0.0,
+    "best_epoch": 42,
+    "best_val_loss": 0.5499902271798679,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.6
+  },
+  "UNETPP_SI_W1.0_seed0": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 35,
+    "best_val_loss": 0.44843571278310956,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 9.0
+  },
+  "UNETPP_SI_W0.5_seed0": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 0.5,
+    "best_epoch": 42,
+    "best_val_loss": 0.44936133388962063,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 9.0
+  },
+  "UNETPP_SI_W0.0_seed0": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 0.0,
+    "best_epoch": 27,
+    "best_val_loss": 0.44926730951383,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.9
+  },
+  "UNET_SI_W1.0_seed1": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 39,
+    "best_val_loss": 0.4460504684774649,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 4.0
+  },
+  "UNET_SI_W1.0_seed2": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 38,
+    "best_val_loss": 0.49842968795980724,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 4.0
+  },
+  "UNET_SI_W1.0_seed3": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 34,
+    "best_val_loss": 0.45609142844166073,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 3.9
+  },
+  "UNET_SI_W1.0_seed5": {
+    "arch": "unet",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 30,
+    "best_val_loss": 0.5005781785363242,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 3.9
+  },
+  "UNETPP_SI_W1.0_seed1": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 39,
+    "best_val_loss": 0.42924673819825765,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 9.0
+  },
+  "UNETPP_SI_W1.0_seed2": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 37,
+    "best_val_loss": 0.42644343844481875,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 9.0
+  },
+  "UNETPP_SI_W1.0_seed3": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 44,
+    "best_val_loss": 0.4197741040871257,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 9.0
+  },
+  "UNETPP_SI_W1.0_seed5": {
+    "arch": "unetpp",
+    "input": "SS_SI",
+    "alpha": 1.0,
+    "best_epoch": 35,
+    "best_val_loss": 0.4940635984142621,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 9.3
+  }
+}

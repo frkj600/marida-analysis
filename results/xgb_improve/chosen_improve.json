@@ -1,0 +1,14 @@
+{
+  "chosen": {
+    "alpha": 0.5,
+    "max_delta_step": 0,
+    "max_depth": 8,
+    "threshold": 0.85
+  },
+  "baseline": {
+    "alpha": 1.0,
+    "max_delta_step": 0,
+    "max_depth": 4,
+    "threshold": null
+  }
+}

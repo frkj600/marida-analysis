@@ -1,0 +1,233 @@
+{
+  "sanity_run": false,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    5
+  ],
+  "tuning_seed": 0,
+  "n_features": 25,
+  "selection_rule": "highest (val debris IoU + val mean IoU) / 2 over configurations and argmax/thresholds",
+  "alphas": [
+    1.0,
+    0.5,
+    0.0
+  ],
+  "max_delta_steps": [
+    0,
+    1
+  ],
+  "depths": [
+    4,
+    8
+  ],
+  "learning_rate": 0.1,
+  "min_child_weight": 5,
+  "thresholds": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "fixed_params": {
+    "n_estimators": 2000,
+    "early_stopping_rounds": 50,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "multi:softprob",
+    "eval_metric": "mlogloss",
+    "tree_method": "hist"
+  },
+  "class_weight_rule": "balanced ** alpha, rescaled to mean 1 per training pixel for alpha < 1",
+  "class_weights_by_alpha": {
+    "1.0": [
+      20.091330182941093,
+      44.87063740856844,
+      35.781351554037165,
+      53.99371306425248,
+      11.869095331545925,
+      0.5978628462432736,
+      0.38756470136961574,
+      0.25293973852628726,
+      83.23551075789882,
+      0.4496366568239409,
+      2.8181818181818183
+    ],
+    "0.5": [
+      6.124575026351523,
+      9.152773878226546,
+      8.173347881414703,
+      10.040219576363608,
+      4.707392626048714,
+      1.0565070425027945,
+      0.8506359270340715,
+      0.6871952458518328,
+      12.465966000898229,
+      0.9162256982698963,
+      2.293803008435624
+    ],
+    "0.0": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "confidence_weights_1_to_3": [
+    1.0,
+    0.6666666666666666,
+    0.3333333333333333
+  ],
+  "baseline": {
+    "alpha": 1.0,
+    "max_delta_step": 0,
+    "max_depth": 4,
+    "threshold": null
+  },
+  "chosen": {
+    "alpha": 0.5,
+    "max_delta_step": 0,
+    "max_depth": 8,
+    "threshold": 0.85
+  },
+  "n_jobs": 4,
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0"
+  },
+  "runs": {
+    "XGB_GLCM_baseline_seed0_test": {
+      "config": {
+        "alpha": 1.0,
+        "max_delta_step": 0,
+        "max_depth": 4,
+        "threshold": null
+      },
+      "best_iteration": 82,
+      "trees_used": 83,
+      "minutes": 3.56
+    },
+    "XGB_GLCM_baseline_seed1_test": {
+      "config": {
+        "alpha": 1.0,
+        "max_delta_step": 0,
+        "max_depth": 4,
+        "threshold": null
+      },
+      "best_iteration": 94,
+      "trees_used": 95,
+      "minutes": 4.96
+    },
+    "XGB_GLCM_baseline_seed2_test": {
+      "config": {
+        "alpha": 1.0,
+        "max_delta_step": 0,
+        "max_depth": 4,
+        "threshold": null
+      },
+      "best_iteration": 70,
+      "trees_used": 71,
+      "minutes": 3.49
+    },
+    "XGB_GLCM_baseline_seed3_test": {
+      "config": {
+        "alpha": 1.0,
+        "max_delta_step": 0,
+        "max_depth": 4,
+        "threshold": null
+      },
+      "best_iteration": 83,
+      "trees_used": 84,
+      "minutes": 4.69
+    },
+    "XGB_GLCM_baseline_seed5_test": {
+      "config": {
+        "alpha": 1.0,
+        "max_delta_step": 0,
+        "max_depth": 4,
+        "threshold": null
+      },
+      "best_iteration": 75,
+      "trees_used": 76,
+      "minutes": 5.48
+    },
+    "XGB_GLCM_improved_seed0_test": {
+      "config": {
+        "alpha": 0.5,
+        "max_delta_step": 0,
+        "max_depth": 8,
+        "threshold": 0.85
+      },
+      "best_iteration": 63,
+      "trees_used": 64,
+      "minutes": 5.55
+    },
+    "XGB_GLCM_improved_seed1_test": {
+      "config": {
+        "alpha": 0.5,
+        "max_delta_step": 0,
+        "max_depth": 8,
+        "threshold": 0.85
+      },
+      "best_iteration": 65,
+      "trees_used": 66,
+      "minutes": 6.53
+    },
+    "XGB_GLCM_improved_seed2_test": {
+      "config": {
+        "alpha": 0.5,
+        "max_delta_step": 0,
+        "max_depth": 8,
+        "threshold": 0.85
+      },
+      "best_iteration": 54,
+      "trees_used": 55,
+      "minutes": 5.85
+    },
+    "XGB_GLCM_improved_seed3_test": {
+      "config": {
+        "alpha": 0.5,
+        "max_delta_step": 0,
+        "max_depth": 8,
+        "threshold": 0.85
+      },
+      "best_iteration": 57,
+      "trees_used": 58,
+      "minutes": 4.54
+    },
+    "XGB_GLCM_improved_seed5_test": {
+      "config": {
+        "alpha": 0.5,
+        "max_delta_step": 0,
+        "max_depth": 8,
+        "threshold": 0.85
+      },
+      "best_iteration": 55,
+      "trees_used": 56,
+      "minutes": 5.24
+    }
+  }
+}

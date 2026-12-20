@@ -1,0 +1,37 @@
+{
+  "UNET_seed0": {
+    "best_epoch": 42,
+    "best_val_loss": 0.5691196840433848,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 2.3
+  },
+  "UNET_seed1": {
+    "best_epoch": 39,
+    "best_val_loss": 0.6531056307611012,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 2.2
+  },
+  "UNET_seed2": {
+    "best_epoch": 37,
+    "best_val_loss": 0.5261489642517907,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 2.2
+  },
+  "UNET_seed3": {
+    "best_epoch": 42,
+    "best_val_loss": 0.5773556345985049,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 2.2
+  },
+  "UNET_seed5": {
+    "best_epoch": 44,
+    "best_val_loss": 0.5865845492198354,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 2.2
+  }
+}

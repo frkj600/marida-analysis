@@ -1,0 +1,422 @@
+{
+  "XGB_SS_baseline_seed0_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 113,
+    "minutes": 0.26
+  },
+  "XGB_SS_baseline_seed1_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 112,
+    "minutes": 0.23
+  },
+  "XGB_SS_baseline_seed2_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 107,
+    "minutes": 0.36
+  },
+  "XGB_SS_baseline_seed3_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 130,
+    "minutes": 0.35
+  },
+  "XGB_SS_baseline_seed5_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 122,
+    "minutes": 0.27
+  },
+  "XGB_SS_final_seed0_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 125,
+    "minutes": 0.26
+  },
+  "XGB_SS_final_seed1_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 117,
+    "minutes": 0.23
+  },
+  "XGB_SS_final_seed2_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 128,
+    "minutes": 0.24
+  },
+  "XGB_SS_final_seed3_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 122,
+    "minutes": 0.24
+  },
+  "XGB_SS_final_seed5_test": {
+    "config": {
+      "features": "SS",
+      "alpha": 0.5,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 119,
+    "minutes": 0.25
+  },
+  "XGB_SS_SI_baseline_seed0_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 90,
+    "minutes": 0.23
+  },
+  "XGB_SS_SI_baseline_seed1_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 101,
+    "minutes": 0.25
+  },
+  "XGB_SS_SI_baseline_seed2_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 96,
+    "minutes": 0.24
+  },
+  "XGB_SS_SI_baseline_seed3_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 92,
+    "minutes": 0.24
+  },
+  "XGB_SS_SI_baseline_seed5_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "min_child_weight": 1,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 101,
+    "minutes": 0.27
+  },
+  "XGB_SS_SI_final_seed0_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 95,
+    "minutes": 0.21
+  },
+  "XGB_SS_SI_final_seed1_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 92,
+    "minutes": 0.21
+  },
+  "XGB_SS_SI_final_seed2_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 73,
+    "minutes": 0.19
+  },
+  "XGB_SS_SI_final_seed3_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 96,
+    "minutes": 0.21
+  },
+  "XGB_SS_SI_final_seed5_test": {
+    "config": {
+      "features": "SS_SI",
+      "alpha": 0.0,
+      "max_delta_step": 1,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 89,
+    "minutes": 0.21
+  },
+  "XGB_SS_SI_GLCM_baseline_seed0_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 83,
+    "minutes": 0.18
+  },
+  "XGB_SS_SI_GLCM_baseline_seed1_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 95,
+    "minutes": 0.2
+  },
+  "XGB_SS_SI_GLCM_baseline_seed2_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 71,
+    "minutes": 0.16
+  },
+  "XGB_SS_SI_GLCM_baseline_seed3_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 84,
+    "minutes": 0.17
+  },
+  "XGB_SS_SI_GLCM_baseline_seed5_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 1.0,
+      "max_delta_step": 0,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "argmax",
+      "threshold": null
+    },
+    "trees_used": 76,
+    "minutes": 0.17
+  },
+  "XGB_SS_SI_GLCM_final_seed0_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 0.5,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo_threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 64,
+    "minutes": 0.19
+  },
+  "XGB_SS_SI_GLCM_final_seed1_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 0.5,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo_threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 66,
+    "minutes": 0.19
+  },
+  "XGB_SS_SI_GLCM_final_seed2_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 0.5,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo_threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 55,
+    "minutes": 0.17
+  },
+  "XGB_SS_SI_GLCM_final_seed3_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 0.5,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo_threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 58,
+    "minutes": 0.17
+  },
+  "XGB_SS_SI_GLCM_final_seed5_test": {
+    "config": {
+      "features": "SS_SI_GLCM",
+      "alpha": 0.5,
+      "max_delta_step": 0,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 5,
+      "rule": "undo_threshold",
+      "threshold": 0.45
+    },
+    "trees_used": 56,
+    "minutes": 0.18
+  }
+}

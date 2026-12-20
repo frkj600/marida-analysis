@@ -1,0 +1,31 @@
+Change,Metric,Before,After,After - before,Better
+U-Net: decision rule (argmax -> tuned),debris_iou,0.279 ± 0.074,0.288 ± 0.079,0.009 ± 0.008,5/5
+U-Net: decision rule (argmax -> tuned),mean_iou,0.540 ± 0.033,0.541 ± 0.030,0.000 ± 0.003,3/5
+U-Net: decision rule (argmax -> tuned),precision,0.323 ± 0.109,0.329 ± 0.106,0.006 ± 0.007,4/5
+U-Net: decision rule (argmax -> tuned),recall,0.702 ± 0.097,0.714 ± 0.065,0.012 ± 0.041,3/5
+U-Net: decision rule (argmax -> tuned),false_alarms,621 ± 225,611 ± 226,-10 ± 52,3/5
+"U-Net: input 11 -> 19 channels (alpha 1, tuned)",debris_iou,0.288 ± 0.079,0.503 ± 0.025,0.215 ± 0.073,5/5
+"U-Net: input 11 -> 19 channels (alpha 1, tuned)",mean_iou,0.541 ± 0.030,0.630 ± 0.028,0.089 ± 0.054,5/5
+"U-Net: input 11 -> 19 channels (alpha 1, tuned)",precision,0.329 ± 0.106,0.606 ± 0.059,0.276 ± 0.080,5/5
+"U-Net: input 11 -> 19 channels (alpha 1, tuned)",recall,0.714 ± 0.065,0.755 ± 0.044,0.040 ± 0.072,4/5
+"U-Net: input 11 -> 19 channels (alpha 1, tuned)",false_alarms,611 ± 226,193 ± 57,-418 ± 190,5/5
+U-Net: TOTAL baseline -> fine-tuned,debris_iou,0.279 ± 0.074,0.503 ± 0.025,0.224 ± 0.071,5/5
+U-Net: TOTAL baseline -> fine-tuned,mean_iou,0.540 ± 0.033,0.630 ± 0.028,0.090 ± 0.057,5/5
+U-Net: TOTAL baseline -> fine-tuned,precision,0.323 ± 0.109,0.606 ± 0.059,0.283 ± 0.084,5/5
+U-Net: TOTAL baseline -> fine-tuned,recall,0.702 ± 0.097,0.755 ± 0.044,0.052 ± 0.100,3/5
+U-Net: TOTAL baseline -> fine-tuned,false_alarms,621 ± 225,193 ± 57,-429 ± 191,5/5
+UNet++: decision rule (argmax -> tuned),debris_iou,0.244 ± 0.052,0.299 ± 0.056,0.055 ± 0.021,5/5
+UNet++: decision rule (argmax -> tuned),mean_iou,0.533 ± 0.037,0.546 ± 0.039,0.012 ± 0.007,5/5
+UNet++: decision rule (argmax -> tuned),precision,0.278 ± 0.061,0.397 ± 0.070,0.119 ± 0.030,5/5
+UNet++: decision rule (argmax -> tuned),recall,0.663 ± 0.054,0.545 ± 0.072,-0.118 ± 0.026,0/5
+UNet++: decision rule (argmax -> tuned),false_alarms,681 ± 157,321 ± 69,-359 ± 116,5/5
+"UNet++: input 11 -> 19 channels (alpha 1, tuned)",debris_iou,0.299 ± 0.056,0.496 ± 0.068,0.197 ± 0.019,5/5
+"UNet++: input 11 -> 19 channels (alpha 1, tuned)",mean_iou,0.546 ± 0.039,0.637 ± 0.023,0.091 ± 0.037,5/5
+"UNet++: input 11 -> 19 channels (alpha 1, tuned)",precision,0.397 ± 0.070,0.558 ± 0.089,0.162 ± 0.040,5/5
+"UNet++: input 11 -> 19 channels (alpha 1, tuned)",recall,0.545 ± 0.072,0.821 ± 0.019,0.276 ± 0.086,5/5
+"UNet++: input 11 -> 19 channels (alpha 1, tuned)",false_alarms,321 ± 69,261 ± 101,-61 ± 89,4/5
+UNet++: TOTAL baseline -> fine-tuned,debris_iou,0.244 ± 0.052,0.496 ± 0.068,0.252 ± 0.038,5/5
+UNet++: TOTAL baseline -> fine-tuned,mean_iou,0.533 ± 0.037,0.637 ± 0.023,0.104 ± 0.034,5/5
+UNet++: TOTAL baseline -> fine-tuned,precision,0.278 ± 0.061,0.558 ± 0.089,0.281 ± 0.055,5/5
+UNet++: TOTAL baseline -> fine-tuned,recall,0.663 ± 0.054,0.821 ± 0.019,0.158 ± 0.066,5/5
+UNet++: TOTAL baseline -> fine-tuned,false_alarms,681 ± 157,261 ± 101,-420 ± 135,5/5

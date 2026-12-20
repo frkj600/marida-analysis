@@ -1,0 +1,37 @@
+{
+  "UNETPP_seed0": {
+    "best_epoch": 35,
+    "best_val_loss": 0.5278251192399434,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.5
+  },
+  "UNETPP_seed1": {
+    "best_epoch": 40,
+    "best_val_loss": 0.604909537803559,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.5
+  },
+  "UNETPP_seed2": {
+    "best_epoch": 38,
+    "best_val_loss": 0.5361407654626029,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.4
+  },
+  "UNETPP_seed3": {
+    "best_epoch": 38,
+    "best_val_loss": 0.5715427952153342,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.4
+  },
+  "UNETPP_seed5": {
+    "best_epoch": 44,
+    "best_val_loss": 0.5218017676046917,
+    "epochs": 44,
+    "cudnn": "cuDNN 91002",
+    "minutes_this_session": 8.5
+  }
+}

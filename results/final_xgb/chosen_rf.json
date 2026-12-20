@@ -1,0 +1,14 @@
+{
+  "SS": {
+    "rule": "threshold",
+    "threshold": 0.45
+  },
+  "SS_SI": {
+    "rule": "threshold",
+    "threshold": 0.5
+  },
+  "SS_SI_GLCM": {
+    "rule": "threshold",
+    "threshold": 0.5
+  }
+}
