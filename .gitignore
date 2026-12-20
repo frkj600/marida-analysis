@@ -1,4 +1,18 @@
-datasets/marida_rf_reproduction.zip
-datasets/splits.zip
+# macOS
 .DS_Store
-.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MSI job logs
+*.log
+
+# Raw MARIDA data (download separately; too large for GitHub)
+patches/
+*.tif

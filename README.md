@@ -17,9 +17,7 @@ We reproduced the Random Forest and U-Net baselines from the original MARIDA pap
 
 ## Dataset
 
-We used the Marine Debris Archive (MARIDA) dataset, which consists of 1,381 Sentinel-2 image patches of size 256 × 256 pixels.
-
-The official dataset splits were maintained throughout the experiments.
+We used the Marine Debris Archive (MARIDA) dataset, which consists of 1,381 Sentinel-2 image patches of size 256 × 256 pixels. Only labelled pixels are used, and classes 12–15 are merged into Marine Water, which gives 11 classes. The official dataset splits were maintained throughout the experiments.
 
 | Split | Patches | Labelled Pixels | Debris Pixels |
 |-------|---------|-----------------|---------------|
@@ -28,7 +26,7 @@ The official dataset splits were maintained throughout the experiments.
 | Testing | 359 | 194,863 | 381 |
 | Total | 1,381 | 837,377 | 3,399 |
 
-Dataset: https://marine-debris.github.io/
+The MARIDA images are **not included** in this repository. Download them from https://marine-debris.github.io/.
 
 ## Models Implemented
 
@@ -50,7 +48,7 @@ We experimented with three different feature sets.
 
 The spectral indices include NDVI, NDWI, NDMI, FAI, FDI, SI, NRD and BSI.
 
-The GLCM texture features include contrast, dissimilarity, homogeneity, energy, correlation and angular second moment.
+The GLCM texture features include contrast, dissimilarity, homogeneity, energy, correlation and angular second moment, computed over a 13 × 13 window.
 
 ## Experiments Performed
 
@@ -75,7 +73,7 @@ The GLCM texture features include contrast, dissimilarity, homogeneity, energy, 
 - F1 Score
 - False Positives
 
-All final model configurations were evaluated using five random seeds (0, 1, 2, 3 and 5).
+All final model configurations were evaluated using five random seeds (0, 1, 2, 3 and 5), and results are reported as the mean. All settings (class-weight strength, tree size, decision rule and threshold) were chosen on the validation set; the test set was used once, at the end.
 
 ## Final Results
 
@@ -83,11 +81,13 @@ The following table summarizes the performance of the selected model configurati
 
 | Model | Features | Debris IoU | Precision | Recall | False Positives | mIoU |
 |-------|----------|------------|-----------|--------|-----------------|------|
-| Random Forest | 25 | 0.669 | 0.735 | **0.882** | 121 | 0.687 |
+| Random Forest (tuned threshold) | 25 | 0.669 | 0.735 | **0.882** | 121 | 0.687 |
 | XGBoost | 25 | 0.665 | **0.792** | 0.806 | **81** | **0.692** |
 | LightGBM | 19 | **0.675** | 0.773 | 0.841 | 94 | 0.609 |
-| U-Net | 19 | 0.503 | 0.606 | 0.755 | 193 | 0.630 |
-| U-Net++ | 19 | 0.496 | 0.558 | 0.821 | 261 | 0.637 |
+| U-Net (fine-tuned) | 19 | 0.503 | 0.606 | 0.755 | 193 | 0.630 |
+| U-Net++ (fine-tuned) | 19 | 0.496 | 0.558 | 0.821 | 261 | 0.637 |
+
+For reference, the paper reports a debris IoU of 0.65 for its RF and 0.33 for its U-Net. Our U-Net and U-Net++ baselines on 11 bands reached 0.279 and 0.244.
 
 ## Key Findings
 
@@ -96,25 +96,75 @@ The following table summarizes the performance of the selected model configurati
 - Random Forest achieved the highest recall among the selected configurations.
 - Spectral indices improved debris detection across all five model families.
 - Adding texture features did not consistently improve debris detection.
-- Decision threshold tuning significantly improved the performance of several models.
+- Decision threshold tuning substantially improved the performance of several models.
 - The near-infrared band B8 was particularly important for marine debris detection.
 - Marine water, ships and natural organic material were common sources of false positives.
 
+## Repository Layout
+
+```
+marida-analysis/
+├── models/                      notebooks (executed versions, with outputs)
+├── results/                     tables, plots and settings produced by each notebook
+├── msi-batch-runs/batches/      sbatch scripts used to run the notebooks on MSI
+├── splits.zip                   train / validation / test patch lists
+└── marida_rf_reproduction.zip   RF reproduction results
+```
+
 ## Notebooks
 
-| Notebook | Description |
-|----------|-------------|
-| rf_all_3_models.ipynb | Random Forest baseline reproduction |
-| rf_all_3_models_remaining_4_seeds.ipynb | Random Forest experiments across additional seeds |
-| xgb_all_3_models.ipynb | Initial XGBoost experiments |
-| xgb_final_run.ipynb | XGBoost tuning, final evaluation and Random Forest threshold tuning |
-| lgbm_final_run.ipynb | LightGBM tuning and final evaluation |
-| unet_final_run.ipynb | U-Net baseline experiments |
-| unetpp_final_run.ipynb | U-Net++ baseline experiments |
-| unet_fine_tuned_run.ipynb | U-Net and U-Net++ fine-tuning |
-| band_ablation_run.ipynb | Individual spectral band removal experiments |
-| final_comparison.ipynb | Comparison of tree-based models |
-| unet_comparison.ipynb | Neural network model comparison |
+| Notebook | Results folder | Description |
+|---|---|---|
+| `rf_all_3_models.ipynb` | `marida_rf_reproduction.zip` | Random Forest baseline reproduction |
+| `rf_all_3_models_remaining_4_seeds.ipynb` | `marida_rf_reproduction.zip` | Random Forest experiments across additional seeds |
+| `xgb_all_3_models.ipynb` | `results/xgb/` | Initial XGBoost experiments |
+| `xgb_final_run.ipynb` | `results/final_xgb/` | XGBoost tuning, final evaluation and Random Forest threshold tuning |
+| `lgbm_final_run.ipynb` | `results/final_lgbm/` | LightGBM tuning and final evaluation |
+| `final_comparison.ipynb` | `results/final_comparison/` | Comparison of tree-based models |
+| `band_ablation_run.ipynb` | `results/band_ablation/` | Individual spectral band removal experiments |
+| `unet_final_run.ipynb` | `results/unet/` | U-Net baseline experiments |
+| `unetpp_final_run.ipynb` | `results/unetpp/` | U-Net++ baseline experiments |
+| `unet_fine_tuned_run.ipynb` | `results/unet_fine_tuned/` | U-Net and U-Net++ fine-tuning |
+| `unet_comparison.ipynb` | `results/unet_comparison/` | Neural network model comparison |
+| `MARIDA_5_models_MSI.ipynb` | `results/MARIDA_confusion_49ksspoy.zip` | Final test confusion matrices for the five main models |
+
+`results/xgb_improve/` and `results/lgbm_improve/` hold earlier intermediate runs, kept for reference.
+
+## Paths: Where Data Is Read and Results Are Saved
+
+Every notebook sets its paths in the **first code cell (settings)**:
+
+| Setting | Our value on MSI | Meaning |
+|---|---|---|
+| `DATA_DIR` | `/projects/standard/csci8523/shared/marida` | The MARIDA dataset (read only) |
+| `PROJECT_DIR` | our project folder on MSI | A writable folder; results go to `PROJECT_DIR/results/<name>/` |
+| `RF_DIR` | `~/marida_rf_reproduction` | RF results and the feature cache that the tree notebooks reuse |
+| `ROOT` (only `MARIDA_5_models_MSI.ipynb`) | `PROJECT_DIR/results` | Where it reads the saved results |
+
+`DATA_DIR` must have the standard MARIDA layout:
+
+```
+DATA_DIR/
+├── splits/    train_X.txt, val_X.txt, test_X.txt   (patch names, as in splits.zip)
+└── patches/   <scene>/<patch>.tif        11-band image
+               <scene>/<patch>_cl.tif     class labels
+               <scene>/<patch>_conf.tif   annotation confidence
+```
+
+**How results are saved**
+
+| Notebook | Saved to |
+|---|---|
+| RF | `RF_DIR/paper/` (results) and `RF_DIR/features/` (feature cache) |
+| XGBoost final, LightGBM final | `PROJECT_DIR/results/final_xgb/`, `.../final_lgbm/` |
+| Initial XGBoost | `PROJECT_DIR/results/xgb/` |
+| Final comparison, band ablation | `.../final_comparison/`, `.../band_ablation/` |
+| U-Net, U-Net++, fine-tuned, comparison | `.../unet/`, `.../unetpp/`, `.../unet_fine_tuned/`, `.../unet_comparison/` |
+
+- Each run writes per-seed files: `<MODEL>_seed<N>_test_metrics.csv`, `_test_confusion.csv` and `_test_pred.npy`. The networks also save checkpoints in `checkpoints/` and training histories.
+- Summary tables, plots and `settings.json` are written to the same folder.
+- With `SANITY_RUN = True`, a notebook runs a quick check on a small sample and writes to a `sanity/` subfolder, so the real results are untouched.
+- The `results/` folder in this repository is a copy of `PROJECT_DIR/results/` from MSI. `marida_rf_reproduction.zip` is a copy of `RF_DIR`, without the feature cache.
 
 ## Requirements
 
@@ -123,26 +173,29 @@ The experiments were conducted using Python and Jupyter Notebooks on the Minneso
 The main libraries used include:
 
 - NumPy
-- Pandas
 - Matplotlib
 - Scikit-learn
 - Scikit-image
 - Rasterio
 - XGBoost
 - LightGBM
-- PyTorch
+- PyTorch (CUDA build, for the networks)
 
 ## How to Run
 
 1. Download the MARIDA dataset from the official dataset website.
 2. Clone or download this repository.
 3. Install the required Python libraries.
-4. Update the dataset, cache and output directory paths in the notebooks according to your local environment.
-5. Run the baseline and feature extraction notebooks.
-6. Run the model training and tuning notebooks.
-7. Run the comparison, ablation and evaluation notebooks after generating the required model outputs.
+4. Set `DATA_DIR`, `PROJECT_DIR` and `RF_DIR` in each notebook's settings cell, and the `cd` path in each sbatch script, to your own folders.
+5. Run the notebooks in this order:
+   1. Random Forest (builds the feature cache that the tree notebooks reuse)
+   2. XGBoost and LightGBM
+   3. Final comparison and band ablation
+   4. U-Net and U-Net++ baselines
+   5. Fine-tuned networks
+   6. Network comparison
 
-The notebooks were originally developed on MSI. Directory paths may need to be modified before running them on another system. GPU access is recommended for training the deep learning models.
+On MSI, each notebook was run with its sbatch script, for example `sbatch --account=csci8523 msi-batch-runs/batches/run_xgb_final.sbatch`. Each notebook saves its progress and skips finished runs when it is run again. GPU access is needed to train the deep learning models.
 
 ## References
 
@@ -151,4 +204,3 @@ The notebooks were originally developed on MSI. Directory paths may need to be m
 
 2. MARIDA Dataset and Project Website.
    https://marine-debris.github.io/
-

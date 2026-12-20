@@ -1,0 +1,26 @@
+#!/bin/bash
+# Runs xgb_final.ipynb as an MSI batch job (no browser session needed).
+# Submit with:  sbatch run_xgb_final.sbatch
+# If the job stops (time limit or error), submit it again: finished runs are skipped.
+#SBATCH --job-name=marida_xgb_final
+#SBATCH --time=06:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+#SBATCH --mem=48G
+#SBATCH --partition=msismall
+#SBATCH --output=xgb_final_%j.log
+
+set -euo pipefail
+cd /projects/standard/csci8523/shared/anjum029
+
+module load conda
+eval "$(conda shell.bash hook)"
+conda activate marida
+
+echo "Started $(date) on $(hostname) with ${SLURM_CPUS_PER_TASK} cores"
+jupyter nbconvert --to notebook --execute xgb_final.ipynb \
+    --output xgb_final_run.ipynb \
+    --ExecutePreprocessor.timeout=-1 \
+    --ExecutePreprocessor.kernel_name=marida
+echo "Finished $(date)"
